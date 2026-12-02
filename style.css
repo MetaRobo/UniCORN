@@ -21,3 +21,12 @@ h1{font-size:clamp(28px,2.65vw,44px);font-weight:750;line-height:1.2;letter-spac
 
 /* Keep all four resource labels together, including on narrow screens. */
 .links{flex-wrap:nowrap;gap:12px}.links .pill{justify-content:center;white-space:nowrap}@media(max-width:480px){.links{gap:7px}.links .pill{padding:9px 13px;font-size:14px}}
+
+/* UniCORN identity and a more compact publication header. */
+nav .brand{display:inline-flex;align-items:center;gap:10px;font-size:25px}
+.brand .unicorn-logo{width:38px;height:38px;object-fit:contain;flex:none}
+.project-name{display:flex;align-items:center;justify-content:center;gap:16px;font-size:clamp(48px,4.2vw,68px);letter-spacing:-2px;margin-bottom:24px}
+.project-name .unicorn-logo{width:76px;height:76px;object-fit:contain;flex:none}
+h1{font-size:clamp(25px,2.25vw,36px);line-height:1.25;margin-bottom:30px;letter-spacing:-.7px}
+.authors{font-size:21px;column-gap:24px;row-gap:8px}
+@media(max-width:760px){nav .brand{font-size:23px}.brand .unicorn-logo{width:32px;height:32px}.project-name{font-size:48px;gap:10px}.project-name .unicorn-logo{width:58px;height:58px}h1{font-size:25px}.authors{font-size:18px;column-gap:18px;row-gap:6px}}
